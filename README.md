@@ -90,11 +90,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 👷 Check out what I'm currently working on
 
-- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (today)
-- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (today)
-- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (today)
-- [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (1 day ago)
-- [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (4 days ago)
+- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (1 day ago)
+- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (1 day ago)
+- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (1 day ago)
+- [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (2 days ago)
+- [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (5 days ago)
 
 ### 🌱 My latest projects
 
@@ -106,11 +106,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 🔨 My recent Pull Requests
 
-- [perf(fonts): cut Literata to the weights and optical sizes the site sets](https://github.com/sanchpet/garden/pull/125) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [perf(fonts): hash font file names so they can be cached forever](https://github.com/sanchpet/garden/pull/124) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [fix(core): resolve the content index&#39;s address when the page loads](https://github.com/sanchpet/garden/pull/123) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [perf: lazy content index, metric-matched fallback fonts, stable covers](https://github.com/sanchpet/garden/pull/122) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [perf(publish): ETag files derived from content](https://github.com/sanchpet/garden/pull/121) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [perf(fonts): cut Literata to the weights and optical sizes the site sets](https://github.com/sanchpet/garden/pull/125) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [perf(fonts): hash font file names so they can be cached forever](https://github.com/sanchpet/garden/pull/124) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [fix(core): resolve the content index&#39;s address when the page loads](https://github.com/sanchpet/garden/pull/123) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [perf: lazy content index, metric-matched fallback fonts, stable covers](https://github.com/sanchpet/garden/pull/122) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [perf(publish): ETag files derived from content](https://github.com/sanchpet/garden/pull/121) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
 
 ### 📓 Gists I wrote
 
@@ -119,10 +119,10 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### ⭐ Recent Stars
 
-- [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (1 day ago)
-- [pdb-operator/pdb-operator](https://github.com/pdb-operator/pdb-operator) - Intelligent Pod Disruption Budget Management for Kubernetes (6 days ago)
-- [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks (6 days ago)
-- [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support (6 days ago)
+- [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (2 days ago)
+- [pdb-operator/pdb-operator](https://github.com/pdb-operator/pdb-operator) - Intelligent Pod Disruption Budget Management for Kubernetes (1 week ago)
+- [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks (1 week ago)
+- [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support (1 week ago)
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (1 week ago)
 
 ### 👯 Check out some of my recent followers
