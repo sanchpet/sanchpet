@@ -90,7 +90,7 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 👷 Check out what I'm currently working on
 
-- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (1 day ago)
+- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (today)
 - [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (1 day ago)
 - [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (1 day ago)
 - [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (2 days ago)
@@ -106,11 +106,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 🔨 My recent Pull Requests
 
+- [perf(fonts): ship Caveat at its one weight, 700](https://github.com/sanchpet/garden/pull/129) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [fix(fonts): keep a late font out of the page when the router starts late](https://github.com/sanchpet/garden/pull/128) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [perf(fonts): cap the first-visit wait for Literata at a second](https://github.com/sanchpet/garden/pull/127) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [ci(publish): keep the previous build&#39;s hashed files for a week](https://github.com/sanchpet/garden/pull/126) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
 - [perf(fonts): cut Literata to the weights and optical sizes the site sets](https://github.com/sanchpet/garden/pull/125) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [perf(fonts): hash font file names so they can be cached forever](https://github.com/sanchpet/garden/pull/124) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [fix(core): resolve the content index&#39;s address when the page loads](https://github.com/sanchpet/garden/pull/123) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [perf: lazy content index, metric-matched fallback fonts, stable covers](https://github.com/sanchpet/garden/pull/122) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [perf(publish): ETag files derived from content](https://github.com/sanchpet/garden/pull/121) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
 
 ### 📓 Gists I wrote
 
