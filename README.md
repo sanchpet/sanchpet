@@ -91,7 +91,7 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 ### 👷 Check out what I'm currently working on
 
 - [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (today)
-- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (1 day ago)
+- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (today)
 - [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (1 day ago)
 - [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (2 days ago)
 - [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (5 days ago)
@@ -106,11 +106,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 🔨 My recent Pull Requests
 
-- [perf(fonts): ship Caveat at its one weight, 700](https://github.com/sanchpet/garden/pull/129) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [fix(fonts): keep a late font out of the page when the router starts late](https://github.com/sanchpet/garden/pull/128) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [perf(fonts): cap the first-visit wait for Literata at a second](https://github.com/sanchpet/garden/pull/127) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [ci(publish): keep the previous build&#39;s hashed files for a week](https://github.com/sanchpet/garden/pull/126) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [perf(fonts): cut Literata to the weights and optical sizes the site sets](https://github.com/sanchpet/garden/pull/125) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [docs(agents): credit in the colophon what a reader notices](https://github.com/sanchpet/garden/pull/141) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [fix(spa): load in full a page from a newer build](https://github.com/sanchpet/garden/pull/140) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [chore(cursor): keep the Tabler Icons copyright notice](https://github.com/sanchpet/garden/pull/138) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [feat(library): the shelf beside the logo and an ex libris where the text ends](https://github.com/sanchpet/garden/pull/137) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [feat(cursor): a hand over the library](https://github.com/sanchpet/garden/pull/136) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
 
 ### 📓 Gists I wrote
 
@@ -119,11 +119,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### ⭐ Recent Stars
 
+- [tym83/kaas](https://github.com/tym83/kaas) - KaaS — Kvaps as a Service: a virtual platform engineer for Cozystack and any Kubernetes cluster (today)
 - [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (2 days ago)
 - [pdb-operator/pdb-operator](https://github.com/pdb-operator/pdb-operator) - Intelligent Pod Disruption Budget Management for Kubernetes (1 week ago)
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks (1 week ago)
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support (1 week ago)
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (1 week ago)
 
 ### 👯 Check out some of my recent followers
 
