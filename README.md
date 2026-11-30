@@ -90,8 +90,8 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 👷 Check out what I'm currently working on
 
-- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (1 day ago)
-- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (1 day ago)
+- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (today)
+- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (today)
 - [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (2 days ago)
 - [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (3 days ago)
 - [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (6 days ago)
@@ -106,11 +106,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 🔨 My recent Pull Requests
 
-- [docs(agents): credit in the colophon what a reader notices](https://github.com/sanchpet/garden/pull/141) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [fix(spa): load in full a page from a newer build](https://github.com/sanchpet/garden/pull/140) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [chore(cursor): keep the Tabler Icons copyright notice](https://github.com/sanchpet/garden/pull/138) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [feat(library): the shelf beside the logo and an ex libris where the text ends](https://github.com/sanchpet/garden/pull/137) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
-- [feat(cursor): a hand over the library](https://github.com/sanchpet/garden/pull/136) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [feat(header): show how long a text took to write](https://github.com/sanchpet/garden/pull/149) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [fix(toc): let the margin contents be clicked, level with the first paragraph](https://github.com/sanchpet/garden/pull/148) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [feat(toc): write the contents out in the margin at the top of a note](https://github.com/sanchpet/garden/pull/147) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [feat(prints): keep prints between runs when PRINTS_CACHE is set](https://github.com/sanchpet/garden/pull/146) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [feat(style): paste the texts&#39; pictures in as prints](https://github.com/sanchpet/garden/pull/145) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
 
 ### 📓 Gists I wrote
 
@@ -127,11 +127,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 👯 Check out some of my recent followers
 
+- [nsvk13](https://github.com/nsvk13)
 - [h1mal1a1](https://github.com/h1mal1a1)
 - [kapitanov](https://github.com/kapitanov)
 - [akemoon](https://github.com/akemoon)
 - [lexfrei](https://github.com/lexfrei)
-- [Raicchuu](https://github.com/Raicchuu)
 
 ## Contribution graph
 <div style="text-align: center;">
