@@ -90,11 +90,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 👷 Check out what I'm currently working on
 
-- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (today)
-- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (today)
-- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (1 day ago)
-- [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (2 days ago)
-- [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (5 days ago)
+- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (1 day ago)
+- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (1 day ago)
+- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (2 days ago)
+- [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (3 days ago)
+- [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (6 days ago)
 
 ### 🌱 My latest projects
 
@@ -106,21 +106,21 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 🔨 My recent Pull Requests
 
-- [docs(agents): credit in the colophon what a reader notices](https://github.com/sanchpet/garden/pull/141) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [fix(spa): load in full a page from a newer build](https://github.com/sanchpet/garden/pull/140) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [chore(cursor): keep the Tabler Icons copyright notice](https://github.com/sanchpet/garden/pull/138) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [feat(library): the shelf beside the logo and an ex libris where the text ends](https://github.com/sanchpet/garden/pull/137) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [feat(cursor): a hand over the library](https://github.com/sanchpet/garden/pull/136) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [docs(agents): credit in the colophon what a reader notices](https://github.com/sanchpet/garden/pull/141) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [fix(spa): load in full a page from a newer build](https://github.com/sanchpet/garden/pull/140) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [chore(cursor): keep the Tabler Icons copyright notice](https://github.com/sanchpet/garden/pull/138) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [feat(library): the shelf beside the logo and an ex libris where the text ends](https://github.com/sanchpet/garden/pull/137) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [feat(cursor): a hand over the library](https://github.com/sanchpet/garden/pull/136) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
 
 ### 📓 Gists I wrote
 
-- [containerd — маршрут изучения от Linux-примитивов до внутренностей демона (срез 01.09.2026)](https://gist.github.com/972def5a458fdf17cd864cae8b3f5d2d) (2 months ago)
+- [containerd — маршрут изучения от Linux-примитивов до внутренностей демона (срез 01.09.2026)](https://gist.github.com/972def5a458fdf17cd864cae8b3f5d2d) (3 months ago)
 - [Telegram message template for Alertmanager &amp; how to add it to your receiver in alertmanager.yml](https://gist.github.com/7641275a42243d3667b3146c5402be40) (2 years ago)
 
 ### ⭐ Recent Stars
 
-- [tym83/kaas](https://github.com/tym83/kaas) - KaaS — Kvaps as a Service: a virtual platform engineer for Cozystack and any Kubernetes cluster (today)
-- [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (2 days ago)
+- [tym83/kaas](https://github.com/tym83/kaas) - KaaS — Kvaps as a Service: a virtual platform engineer for Cozystack and any Kubernetes cluster (1 day ago)
+- [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (3 days ago)
 - [pdb-operator/pdb-operator](https://github.com/pdb-operator/pdb-operator) - Intelligent Pod Disruption Budget Management for Kubernetes (1 week ago)
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks (1 week ago)
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support (1 week ago)
