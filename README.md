@@ -90,11 +90,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 👷 Check out what I'm currently working on
 
-- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (today)
-- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (today)
-- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (2 days ago)
-- [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (3 days ago)
-- [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (6 days ago)
+- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (1 day ago)
+- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (1 day ago)
+- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (3 days ago)
+- [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (4 days ago)
+- [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (1 week ago)
 
 ### 🌱 My latest projects
 
@@ -106,11 +106,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 🔨 My recent Pull Requests
 
-- [feat(header): show how long a text took to write](https://github.com/sanchpet/garden/pull/149) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [fix(toc): let the margin contents be clicked, level with the first paragraph](https://github.com/sanchpet/garden/pull/148) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [feat(toc): write the contents out in the margin at the top of a note](https://github.com/sanchpet/garden/pull/147) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [feat(prints): keep prints between runs when PRINTS_CACHE is set](https://github.com/sanchpet/garden/pull/146) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
-- [feat(style): paste the texts&#39; pictures in as prints](https://github.com/sanchpet/garden/pull/145) on [sanchpet/garden](https://github.com/sanchpet/garden) (today)
+- [feat(header): show how long a text took to write](https://github.com/sanchpet/garden/pull/149) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [fix(toc): let the margin contents be clicked, level with the first paragraph](https://github.com/sanchpet/garden/pull/148) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [feat(toc): write the contents out in the margin at the top of a note](https://github.com/sanchpet/garden/pull/147) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [feat(prints): keep prints between runs when PRINTS_CACHE is set](https://github.com/sanchpet/garden/pull/146) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
+- [feat(style): paste the texts&#39; pictures in as prints](https://github.com/sanchpet/garden/pull/145) on [sanchpet/garden](https://github.com/sanchpet/garden) (1 day ago)
 
 ### 📓 Gists I wrote
 
@@ -119,8 +119,8 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### ⭐ Recent Stars
 
-- [tym83/kaas](https://github.com/tym83/kaas) - KaaS — Kvaps as a Service: a virtual platform engineer for Cozystack and any Kubernetes cluster (1 day ago)
-- [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (3 days ago)
+- [tym83/kaas](https://github.com/tym83/kaas) - KaaS — Kvaps as a Service: a virtual platform engineer for Cozystack and any Kubernetes cluster (2 days ago)
+- [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (4 days ago)
 - [pdb-operator/pdb-operator](https://github.com/pdb-operator/pdb-operator) - Intelligent Pod Disruption Budget Management for Kubernetes (1 week ago)
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks (1 week ago)
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support (1 week ago)
