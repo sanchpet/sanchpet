@@ -90,9 +90,9 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 👷 Check out what I'm currently working on
 
-- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (3 days ago)
-- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (3 days ago)
-- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (6 days ago)
+- [sanchpet/garden](https://github.com/sanchpet/garden) - sanch.pet is a digital garden of Aleksandr Petrov (4 days ago)
+- [sanchpet/garden-texts](https://github.com/sanchpet/garden-texts) - Texts of my digital garden at sanch.pet (4 days ago)
+- [sanchpet/races](https://github.com/sanchpet/races) - World trail and road race calendar aggregator — races.sanch.pet (1 week ago)
 - [amilima/legacy](https://github.com/amilima/legacy) - Первая версия сайта amilima, на память (1 week ago)
 - [sanchpet/dotfiles](https://github.com/sanchpet/dotfiles) - My MacOS dotfiles managed with chezmoi - mise, omz, brew, etc. (1 week ago)
 
@@ -106,11 +106,11 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### 🔨 My recent Pull Requests
 
-- [feat(feed): post a note to Telegram with its quotations, links and code](https://github.com/sanchpet/garden/pull/152) on [sanchpet/garden](https://github.com/sanchpet/garden) (3 days ago)
-- [docs(design): covers are printed by the build](https://github.com/sanchpet/garden/pull/151) on [sanchpet/garden](https://github.com/sanchpet/garden) (3 days ago)
-- [feat(header): show how long a text took to write](https://github.com/sanchpet/garden/pull/149) on [sanchpet/garden](https://github.com/sanchpet/garden) (4 days ago)
-- [fix(toc): let the margin contents be clicked, level with the first paragraph](https://github.com/sanchpet/garden/pull/148) on [sanchpet/garden](https://github.com/sanchpet/garden) (4 days ago)
-- [feat(toc): write the contents out in the margin at the top of a note](https://github.com/sanchpet/garden/pull/147) on [sanchpet/garden](https://github.com/sanchpet/garden) (4 days ago)
+- [feat(feed): post a note to Telegram with its quotations, links and code](https://github.com/sanchpet/garden/pull/152) on [sanchpet/garden](https://github.com/sanchpet/garden) (4 days ago)
+- [docs(design): covers are printed by the build](https://github.com/sanchpet/garden/pull/151) on [sanchpet/garden](https://github.com/sanchpet/garden) (4 days ago)
+- [feat(header): show how long a text took to write](https://github.com/sanchpet/garden/pull/149) on [sanchpet/garden](https://github.com/sanchpet/garden) (5 days ago)
+- [fix(toc): let the margin contents be clicked, level with the first paragraph](https://github.com/sanchpet/garden/pull/148) on [sanchpet/garden](https://github.com/sanchpet/garden) (5 days ago)
+- [feat(toc): write the contents out in the margin at the top of a note](https://github.com/sanchpet/garden/pull/147) on [sanchpet/garden](https://github.com/sanchpet/garden) (5 days ago)
 
 ### 📓 Gists I wrote
 
@@ -119,8 +119,8 @@ Also, check out [devops-cases](https://github.com/inview-club/devops-cases), the
 
 ### ⭐ Recent Stars
 
-- [janestreet/agent_skills](https://github.com/janestreet/agent_skills) - Agent skills (2 days ago)
-- [tym83/kaas](https://github.com/tym83/kaas) - KaaS — Kvaps as a Service: a virtual platform engineer for Cozystack and any Kubernetes cluster (5 days ago)
+- [janestreet/agent_skills](https://github.com/janestreet/agent_skills) - Agent skills (3 days ago)
+- [tym83/kaas](https://github.com/tym83/kaas) - KaaS — Kvaps as a Service: a virtual platform engineer for Cozystack and any Kubernetes cluster (6 days ago)
 - [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data. (1 week ago)
 - [pdb-operator/pdb-operator](https://github.com/pdb-operator/pdb-operator) - Intelligent Pod Disruption Budget Management for Kubernetes (1 week ago)
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks (1 week ago)
